@@ -17,11 +17,11 @@
    * **_No automatizar:_** la navegación e ingreso a las redes sociales ya que difícilmente cambie y sería un caso de una sola ejecución.
 ### Flujo 2: _Realizar una compra_
    * **_Automatizar ahora:_** flujo simple y completo de la compra de un solo producto, puesto que se asegura con ello el correcto funcionamiento de la razón de ser de la aplicación SauceDemo. 
-   * **_Automatizar después:_** otros casos completos de compra pero con la adición del mismo producto y otros productos, casos de campos obligatorios en el checkout.
+   * **_Automatizar después:_** otros casos completos de compra pero con la adición del mismo producto y otros productos, casos de campos obligatorios en el checkout ya que se asegura con ello el correcto pedido de más de un producto.
    * **_No automatizar:_** validaciones de caracteres especiales permitidos, cantidad de caracteres y otros que puedan ser de una sola ejecución.
 ### Flujo 3: _Inventario_
-   * **_Automatizar ahora:_** que exista por lo menos un producto, visualización correcta de los productos que cuente con una imagen, texto, precio y botón Añadir al carrito.
-   * **_Automatizar después:_** el ingreso al detalle de cada producto que coincida la información con la mostrada en la página de inventario.
+   * **_Automatizar ahora:_** que exista por lo menos un producto, visualización correcta de los productos que cuente con una imagen, texto, precio y botón Añadir al carrito, para asegurar que se desarrolle una compra.
+   * **_Automatizar después:_** el ingreso al detalle de cada producto que coincida la información con la mostrada en la página de inventario, ya que los usuarios teniendo la información completa en el home, poco ingresan al detalle del item.
    * **_No automatizar:_** estilos, diseños o imágenes que se pueden actualizar.
 
 ## 3. Indicar si sería: smoke, regresión o e2e
