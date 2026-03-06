@@ -14,7 +14,7 @@
 ### Flujo 1: _Login_
    * **_Automatizar ahora:_** correcto login con usuario estándar (standard_user), puesto que es la base para que todo el core de la aplicación funcione.
    * **_Automatizar después:_** la navegación en el home y casos de login con los otros tipos de usuario ya que no es tan crítico, pero sí necesario para asegurar quién puede ingresar y qué ver.
-   * **_No automatizar:_** el ingreso a las redes sociales ya que difícilmente cambie y sería un caso de una sola ejecución.
+   * **_No automatizar:_** la navegación e ingreso a las redes sociales ya que difícilmente cambie y sería un caso de una sola ejecución.
 ### Flujo 2: _Realizar una compra_
    * **_Automatizar ahora:_** flujo simple y completo de la compra de un solo producto, puesto que se asegura con ello el correcto funcionamiento de la razón de ser de la aplicación SauceDemo. 
    * **_Automatizar después:_** otros casos completos de compra pero con la adición del mismo producto y otros productos, casos de campos obligatorios en el checkout.
